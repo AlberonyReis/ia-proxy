@@ -6,6 +6,8 @@
 
 🇺🇸 [Read in English](README.en.md)
 
+![Diagrama de funcionamento](docs/diagrama.pt-BR.svg)
+
 Um proxy pequeno (um arquivo, só biblioteca padrão do Python) que junta vários fornecedores de IA com **plano grátis** —
 Groq, Google Gemini, OpenRouter (`:free`), NVIDIA NIM ou qualquer API no formato OpenAI — num endereço só,
 **sem entregar as chaves** para quem usa.

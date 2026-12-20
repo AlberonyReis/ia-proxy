@@ -6,6 +6,8 @@
 
 🇧🇷 [Leia em português](README.md)
 
+![How it works diagram](docs/diagrama.en.svg)
+
 A tiny proxy (one file, Python standard library only) that pools several AI providers with a **free tier** —
 Groq, Google Gemini, OpenRouter (`:free`), NVIDIA NIM or any OpenAI-compatible API — behind a single local endpoint,
 **without handing the API keys** to whoever uses it.
