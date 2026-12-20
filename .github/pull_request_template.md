@@ -15,5 +15,5 @@
 - [ ] **Nenhuma chave, senha, endereço interno ou dado pessoal** no código, nos testes ou nesta descrição / **No keys, passwords, internal addresses or personal data**
 - [ ] Atualizei o README (pt-BR e en), se necessário / Updated the READMEs if needed
 
-Ao enviar, concordo que a contribuição fica sob a licença MIT do projeto, e com o [código de conduta](../CODE_OF_CONDUCT.md).
+Ao enviar, concordo que a contribuição fica sob a licença MIT do projeto, e com o [código de conduta](https://github.com/AlberonyReis/ia-proxy/blob/main/CODE_OF_CONDUCT.md).
 By submitting, I agree my contribution is licensed under the project's MIT license and to the code of conduct.
