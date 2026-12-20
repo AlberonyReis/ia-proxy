@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Se você usar este software, cite-o assim. / If you use this software, please cite it as below."
+title: "ia-proxy"
+abstract: "Proxy pequeno (um arquivo, só biblioteca padrão do Python) que junta fornecedores de IA com plano grátis (Groq, Gemini, OpenRouter, NVIDIA NIM ou qualquer API compatível com OpenAI) num endereço local, troca de modelo automaticamente quando um atinge o limite e nunca expõe as chaves para os agentes que o usam."
+type: software
+authors:
+  - given-names: "Alberony Farias"
+    name-particle: "dos"
+    family-names: "Reis"
+    name-suffix: "Junior"
+    alias: "AlberonyReis"
+version: "1.0.0"
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/AlberonyReis/ia-proxy"
+keywords:
+  - llm
+  - openai-compatible
+  - proxy
+  - free-tier
+  - ai-agents
+  - systemd
+  - python

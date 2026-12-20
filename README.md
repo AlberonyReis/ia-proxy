@@ -1,5 +1,10 @@
 # ia-proxy
 
+[![testes](https://github.com/AlberonyReis/ia-proxy/actions/workflows/testes.yml/badge.svg)](https://github.com/AlberonyReis/ia-proxy/actions/workflows/testes.yml)
+[![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green.svg)](LICENSE)
+
+🇺🇸 [Read in English](README.en.md)
+
 Um proxy pequeno (um arquivo, só biblioteca padrão do Python) que junta vários fornecedores de IA com **plano grátis** —
 Groq, Google Gemini, OpenRouter (`:free`), NVIDIA NIM ou qualquer API no formato OpenAI — num endereço só,
 **sem entregar as chaves** para quem usa.
@@ -105,12 +110,17 @@ python3 testes/teste_proxy.py
 
 Sobe fornecedores falsos na própria máquina e confere: lista de modelos, troca automática depois de um 429,
 bloqueio de modelo não liberado, chave escondida na resposta e remoção de campos proibidos. Não precisa de chave nem de internet.
+Também rodam a cada envio ao GitHub (GitHub Actions, Python 3.10 a 3.13).
 
 ## Avisos
 
 - Respeite os termos de uso de cada fornecedor. Use **as suas** chaves, uma conta por fornecedor.
 - Planos grátis costumam usar os pedidos para treinar modelos: **não mande dados sensíveis**.
 - Sem garantia (ver licença).
+
+## Como citar
+
+Veja o [`CITATION.cff`](CITATION.cff) ou o botão "Cite this repository" no GitHub.
 
 ## Licença
 
