@@ -121,6 +121,10 @@ They also run on every push (GitHub Actions, Python 3.10–3.13).
 
 Every contribution is welcome: bug reports, ideas, docs, translations or code. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
+## Reporting a vulnerability
+
+Please don't open a public issue: see [`SECURITY.md`](SECURITY.md) (private reporting on GitHub).
+
 ## Citing
 
 See [`CITATION.cff`](CITATION.cff) or the "Cite this repository" button on GitHub.
