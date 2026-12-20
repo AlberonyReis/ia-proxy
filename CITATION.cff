@@ -4,14 +4,14 @@ title: "ia-proxy"
 abstract: "Proxy pequeno (um arquivo, só biblioteca padrão do Python) que junta fornecedores de IA com plano grátis (Groq, Gemini, OpenRouter, NVIDIA NIM ou qualquer API compatível com OpenAI) num endereço local, troca de modelo automaticamente quando um atinge o limite e nunca expõe as chaves para os agentes que o usam."
 type: software
 authors:
-  - given-names: "Alberony Farias"
-    name-particle: "dos"
-    family-names: "Reis"
-    name-suffix: "Junior"
+  - given-names: "Alberony Farias dos"
+    family-names: "Reis Junior"
     alias: "AlberonyReis"
-version: "1.0.0"
+    orcid: "https://orcid.org/0009-0007-6479-9922"
+version: "1.0.1"
 date-released: "2026-12-20"
 license: MIT
+doi: "10.5281/zenodo.25459396"
 repository-code: "https://github.com/AlberonyReis/ia-proxy"
 keywords:
   - llm

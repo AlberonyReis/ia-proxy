@@ -1,6 +1,7 @@
 # ia-proxy
 
 [![tests](https://github.com/AlberonyReis/ia-proxy/actions/workflows/testes.yml/badge.svg)](https://github.com/AlberonyReis/ia-proxy/actions/workflows/testes.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25459396.svg)](https://doi.org/10.5281/zenodo.25459396)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 🇧🇷 [Leia em português](README.md)
