@@ -29,7 +29,7 @@ depois da aprovação do mantenedor — é normal o pull request ficar esperando
 
 Ao contribuir, você concorda que a sua contribuição fica sob a mesma licença do projeto (MIT).
 
-Comentários, mensagens e documentação podem ser em português ou inglês.
+Comentários, mensagens e documentação podem ser em português ou inglês. Ao participar, siga o [código de conduta](CODE_OF_CONDUCT.md).
 
 ---
 
