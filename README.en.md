@@ -117,6 +117,10 @@ They also run on every push (GitHub Actions, Python 3.10–3.13).
 - Free tiers often use requests for training: **do not send sensitive data**.
 - No warranty (see license).
 
+## Contributing
+
+Every contribution is welcome: bug reports, ideas, docs, translations or code. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
 ## Citing
 
 See [`CITATION.cff`](CITATION.cff) or the "Cite this repository" button on GitHub.

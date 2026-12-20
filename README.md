@@ -121,6 +121,10 @@ Também rodam a cada envio ao GitHub (GitHub Actions, Python 3.10 a 3.13).
 - Planos grátis costumam usar os pedidos para treinar modelos: **não mande dados sensíveis**.
 - Sem garantia (ver licença).
 
+## Como contribuir
+
+Toda contribuição é bem-vinda: problemas, ideias, documentação, traduções ou código. Veja o [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
 ## Como citar
 
 Veja o [`CITATION.cff`](CITATION.cff) ou o botão "Cite this repository" no GitHub.
