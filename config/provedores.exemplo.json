@@ -1,0 +1,39 @@
+{
+  "_leia": "Sem segredos aqui: 'chave' é o NOME do arquivo (na mesma pasta) que guarda a chave. Modelos aceitam padrões: '*' = todos, '*:free' = só os grátis do OpenRouter.",
+  "porta": 4010,
+  "provedores": {
+    "groq": {
+      "url": "https://api.groq.com/openai/v1",
+      "chave": "groq",
+      "modelos": ["*"]
+    },
+    "gemini": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "chave": "gemini",
+      "modelos": ["gemini-*-flash*"]
+    },
+    "openrouter": {
+      "url": "https://openrouter.ai/api/v1",
+      "chave": "openrouter",
+      "modelos": ["*:free"]
+    },
+    "nvidia": {
+      "url": "https://integrate.api.nvidia.com/v1",
+      "chave": "nvidia",
+      "modelos": ["*"]
+    }
+  },
+  "_apelidos": "Use 'auto/<apelido>' no campo model. O proxy tenta os modelos em ordem e pula o que deu limite (429), cota do dia, 404 ou erro (5xx). Troque pelos modelos que existirem hoje em cada fornecedor (GET /v1/models do proxy lista os liberados).",
+  "apelidos": {
+    "codigo": [
+      "nvidia/<modelo-grande-de-codigo>",
+      "openrouter/<modelo>:free",
+      "gemini/<modelo-flash>",
+      "groq/openai/gpt-oss-120b"
+    ],
+    "rapido": [
+      "groq/openai/gpt-oss-20b",
+      "gemini/<modelo-flash-lite>"
+    ]
+  }
+}

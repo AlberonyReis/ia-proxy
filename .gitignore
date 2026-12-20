@@ -1,0 +1,4 @@
+# chaves e configuração real nunca vão para o git
+config/*
+!config/provedores.exemplo.json
+__pycache__/
